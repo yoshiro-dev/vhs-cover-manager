@@ -1,0 +1,6 @@
+@"
+*.mp4
+*.png
+*.log
+config.json
+"@ | Set-Content .gitignore
